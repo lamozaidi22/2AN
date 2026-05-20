@@ -1,0 +1,8 @@
+{
+  "name": "نتائج الامتحانات - ثانوية محمد بوضياف",
+  "description": "بوابة نتائج الامتحانات المدرسية الرسمية لثانوية محمد بوضياف - نظام تفاعلي سريع للاستعلام عن نتائج الطلاب للفصل الثاني مع فرز آلي متميز للهواتف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
